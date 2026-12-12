@@ -1,0 +1,284 @@
+task_id: R-03
+batch_id: R-03-B02
+researcher: ChatGPT / 数据库检索与建设
+submitted_on: '2026-12-12'
+baseline:
+  master_brief: v0.2
+  protocol: v0.1
+  registry_revision: v0.3
+candidates:
+- local_id: c01
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: 开放式吉他箱体
+  claim_type: acoustic_trait
+  claim: 开放式箱体后部辐射通常使声音扩散更广。
+  extracted_fields:
+    tagId: wide_dispersion
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      comparison: 与可比封闭箱体相比
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e01
+    existing_source_id: DS-039
+    source_name: Celestion 箱体开闭结构专题
+    canonical_url: https://celestion.com/blog/open-back-or-closed-back-cabinet-which-is-for-me/
+    publisher: Celestion
+    title: Celestion 箱体开闭结构专题
+    item_url_or_observation_ref: https://celestion.com/blog/open-back-or-closed-back-cabinet-which-is-for-me/
+    locator: 箱体结构比较
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 开放式箱体后部辐射通常使声音扩散更广。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c02
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: 开放式吉他箱体
+  claim_type: acoustic_trait
+  claim: 开放式箱体的低频冲击感通常较弱。
+  extracted_fields:
+    tagId: loose_bass
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      comparison: 与可比封闭箱体相比
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e02
+    existing_source_id: DS-039
+    source_name: Celestion 箱体开闭结构专题
+    canonical_url: https://celestion.com/blog/open-back-or-closed-back-cabinet-which-is-for-me/
+    publisher: Celestion
+    title: Celestion 箱体开闭结构专题
+    item_url_or_observation_ref: https://celestion.com/blog/open-back-or-closed-back-cabinet-which-is-for-me/
+    locator: 低频描述
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 开放式箱体的低频冲击感通常较弱。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c03
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: 封闭式吉他箱体
+  claim_type: acoustic_trait
+  claim: 封闭式箱体通常具有更集中的声音投射。
+  extracted_fields:
+    tagId: directional
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      comparison: 与可比开放箱体相比
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e03
+    existing_source_id: DS-039
+    source_name: Celestion 箱体开闭结构专题
+    canonical_url: https://celestion.com/blog/open-back-or-closed-back-cabinet-which-is-for-me/
+    publisher: Celestion
+    title: Celestion 箱体开闭结构专题
+    item_url_or_observation_ref: https://celestion.com/blog/open-back-or-closed-back-cabinet-which-is-for-me/
+    locator: 声音投射描述
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 封闭式箱体通常具有更集中的声音投射。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c04
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: 封闭式吉他箱体
+  claim_type: acoustic_relationship
+  claim: 箱体内部容积影响低频响应。
+  extracted_fields:
+    factor: internal_volume
+    affected: bass_response
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      comparison: 其余条件可比；具体设计未知
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e04
+    existing_source_id: DS-041
+    source_name: Celestion 箱体设计专题
+    canonical_url: https://celestion.com/blog/thinking-of-using-thiele-small-parameters-to-design-a-guitar-speaker-cab-think/
+    publisher: Celestion
+    title: Celestion 箱体设计专题
+    item_url_or_observation_ref: https://celestion.com/blog/thinking-of-using-thiele-small-parameters-to-design-a-guitar-speaker-cab-think/
+    locator: 箱体容积及设计
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 箱体内部容积影响低频响应。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c05
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Fender ’65 Deluxe Reverb 复刻版
+  claim_type: speaker_configuration
+  claim: 日本区产品配置为一只 Jensen C12K 扬声器。
+  extracted_fields:
+    speaker_model: Jensen C12K
+    speaker_count: 1
+    diameter_inches: 12
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      region: JP
+      variant: 复刻版
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e05
+    existing_source_id: DS-037
+    source_name: Fender ’65 Deluxe Reverb 官方产品资料（日本区）
+    canonical_url: https://jp.fender.com/products/65-deluxe-reverb
+    publisher: Fender
+    title: Fender ’65 Deluxe Reverb 官方产品资料（日本区）
+    item_url_or_observation_ref: https://jp.fender.com/products/65-deluxe-reverb
+    locator: スピーカー / Speakers
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 上一轮 Work 日志记载已核对日本区产品配置；本次仅归档，未重新访问。
+    grade_proposed: A
+    summary: 日本区产品配置为一只 Jensen C12K 扬声器。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c06
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Fender ’65 Twin Reverb 复刻版
+  claim_type: speaker_configuration
+  claim: 日本区产品配置为两只 Jensen C12K 扬声器。
+  extracted_fields:
+    speaker_model: Jensen C12K
+    speaker_count: 2
+    diameter_inches: 12
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      region: JP
+      variant: 复刻版
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e06
+    existing_source_id: DS-038
+    source_name: Fender ’65 Twin Reverb 官方产品资料（日本区）
+    canonical_url: https://jp.fender.com/products/65-twin-reverb
+    publisher: Fender
+    title: Fender ’65 Twin Reverb 官方产品资料（日本区）
+    item_url_or_observation_ref: https://jp.fender.com/products/65-twin-reverb
+    locator: スピーカー / Speakers
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 上一轮 Work 日志记载已核对日本区产品配置；本次仅归档，未重新访问。
+    grade_proposed: A
+    summary: 日本区产品配置为两只 Jensen C12K 扬声器。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。

@@ -1,0 +1,512 @@
+task_id: R-03
+batch_id: R-03-B03
+researcher: ChatGPT / 数据库检索与建设
+submitted_on: '2026-12-12'
+baseline:
+  master_brief: v0.2
+  protocol: v0.1
+  registry_revision: v0.3
+candidates:
+- local_id: c01
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Electro-Voice EVM12L Classic
+  claim_type: power_rating
+  claim: Classic 版本额定功率为 200 W（测试标准待核）。
+  extracted_fields:
+    power_w: 200
+    rating_standard: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      variant: Classic
+      rating_standard: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e01
+    existing_source_id: DS-049
+    source_name: Electro-Voice EVM12L Classic
+    canonical_url: https://products.electrovoice.com/cn/en/evm12l-classic
+    publisher: Electro-Voice
+    title: Electro-Voice EVM12L Classic
+    item_url_or_observation_ref: https://products.electrovoice.com/cn/en/evm12l-classic
+    locator: 额定功率
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: Classic 版本额定功率为 200 W（测试标准待核）。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts:
+  - 历史研究另有 300 W 及 80–7000 Hz 资料线索，版本和定义未确认；不得合并。
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c02
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Celestion Vintage 30
+  claim_type: tone_trait
+  claim: 原厂描述强调具有歌唱性的中频。
+  extracted_fields:
+    tagId: vocal_midrange
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      description_type: manufacturer_subjective
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e02
+    existing_source_id: DS-051
+    source_name: Celestion Vintage 30
+    canonical_url: https://celestion.com/product/Vintage-30/
+    publisher: Celestion
+    title: Celestion Vintage 30
+    item_url_or_observation_ref: https://celestion.com/product/Vintage-30/
+    locator: 产品音色描述
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 原厂描述强调具有歌唱性的中频。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c03
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Celestion Vintage 30
+  claim_type: power_rating
+  claim: 原厂额定功率为 60 W。
+  extracted_fields:
+    power_w: 60
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      rating_standard: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e03
+    existing_source_id: DS-051
+    source_name: Celestion Vintage 30
+    canonical_url: https://celestion.com/product/Vintage-30/
+    publisher: Celestion
+    title: Celestion Vintage 30
+    item_url_or_observation_ref: https://celestion.com/product/Vintage-30/
+    locator: 规格表
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 原厂额定功率为 60 W。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c04
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Celestion G12M Greenback
+  claim_type: tone_trait
+  claim: 原厂描述强调中频起音。
+  extracted_fields:
+    tagId: mid_attack
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      description_type: manufacturer_subjective
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e04
+    existing_source_id: DS-052
+    source_name: Celestion G12M Greenback
+    canonical_url: https://celestion.com/product/g12m-greenback/
+    publisher: Celestion
+    title: Celestion G12M Greenback
+    item_url_or_observation_ref: https://celestion.com/product/g12m-greenback/
+    locator: 产品音色描述
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 原厂描述强调中频起音。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c05
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Celestion G12M Greenback
+  claim_type: power_rating
+  claim: 原厂额定功率为 25 W。
+  extracted_fields:
+    power_w: 25
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      rating_standard: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e05
+    existing_source_id: DS-052
+    source_name: Celestion G12M Greenback
+    canonical_url: https://celestion.com/product/g12m-greenback/
+    publisher: Celestion
+    title: Celestion G12M Greenback
+    item_url_or_observation_ref: https://celestion.com/product/g12m-greenback/
+    locator: 规格表
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 原厂额定功率为 25 W。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c06
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Jensen C12K
+  claim_type: variant_relationship
+  claim: 不同标称阻抗版本的共振参数可能不同。
+  extracted_fields:
+    impedance_variants_ohm:
+    - 4
+    - 8
+    - 16
+    affected: resonance_parameters
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      comparison: 不同阻抗变体
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e06
+    existing_source_id: DS-048
+    source_name: Jensen C12K 规格表
+    canonical_url: https://www.jensentone.com/specification-sheet/15
+    publisher: Jensen
+    title: Jensen C12K 规格表
+    item_url_or_observation_ref: https://www.jensentone.com/specification-sheet/15
+    locator: 各阻抗版本规格表
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 不同标称阻抗版本的共振参数可能不同。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c07
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Jensen C12K
+  claim_type: tone_trait
+  claim: 原厂描述强调较突出的中频。
+  extracted_fields:
+    tagId: mid_forward
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      description_type: manufacturer_subjective
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e07
+    existing_source_id: DS-053
+    source_name: Jensen C12K 产品资料
+    canonical_url: https://www.jensentone.com/vintage-ceramic/c12k
+    publisher: Jensen
+    title: Jensen C12K 产品资料
+    item_url_or_observation_ref: https://www.jensentone.com/vintage-ceramic/c12k
+    locator: 音色描述 / Mids
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 原厂描述强调较突出的中频。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts:
+  - 历史自然语言描述低频饱满与 Tone Chart 低频 Tight 不完全同一维度；禁止直接互换。
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c08
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Eminence GA-SC64
+  claim_type: tone_trait
+  claim: 原厂描述强调温暖的中频。
+  extracted_fields:
+    tagId: warm_midrange
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      description_type: manufacturer_subjective
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e08
+    existing_source_id: DS-050
+    source_name: Eminence GA-SC64
+    canonical_url: https://eminence.com/collections/guitar/products/ga_sc64
+    publisher: Eminence
+    title: Eminence GA-SC64
+    item_url_or_observation_ref: https://eminence.com/collections/guitar/products/ga_sc64
+    locator: 产品音色描述
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 原厂描述强调温暖的中频。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c09
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Eminence GA-SC64
+  claim_type: power_rating
+  claim: 原厂额定功率为 40 W。
+  extracted_fields:
+    power_w: 40
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      rating_standard: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e09
+    existing_source_id: DS-050
+    source_name: Eminence GA-SC64
+    canonical_url: https://eminence.com/collections/guitar/products/ga_sc64
+    publisher: Eminence
+    title: Eminence GA-SC64
+    item_url_or_observation_ref: https://eminence.com/collections/guitar/products/ga_sc64
+    locator: 规格表
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 原厂额定功率为 40 W。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c10
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Celestion G12M Greenback
+  claim_type: tone_trait
+  claim: 原厂描述指出高频相对克制。
+  extracted_fields:
+    tagId: restrained_highs
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      description_type: manufacturer_subjective
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e10
+    existing_source_id: DS-052
+    source_name: Celestion G12M Greenback
+    canonical_url: https://celestion.com/product/g12m-greenback/
+    publisher: Celestion
+    title: Celestion G12M Greenback
+    item_url_or_observation_ref: https://celestion.com/product/g12m-greenback/
+    locator: 产品音色描述
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 原厂描述指出高频相对克制。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。
+- local_id: c11
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Eminence GA-SC64
+  claim_type: tone_trait
+  claim: 原厂描述强调整体频段较均衡。
+  extracted_fields:
+    tagId: balanced
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      description_type: manufacturer_subjective
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e11
+    existing_source_id: DS-050
+    source_name: Eminence GA-SC64
+    canonical_url: https://eminence.com/collections/guitar/products/ga_sc64
+    publisher: Eminence
+    title: Eminence GA-SC64
+    item_url_or_observation_ref: https://eminence.com/collections/guitar/products/ga_sc64
+    locator: 产品音色描述
+    revision_or_commit: null
+    checked_on: null
+    method: 当前聊天历史研究线索；本次归档未独立访问，待逐项核对。
+    grade_proposed: A
+    summary: 原厂描述强调整体频段较均衡。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 许可和项目审核未完成；不得直接入库。
+  - 具体硬件版本及适用条件待确认。
+  - 需重新打开原厂材料并核对所述主张、定位和版本。
+  next_action: 领域负责人复核原厂材料；Qoder 仅在审核及许可通过后合并。

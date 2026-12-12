@@ -1,0 +1,318 @@
+task_id: R-03
+batch_id: R-03-B04
+researcher: ChatGPT / 研究归档
+submitted_on: '2026-12-12'
+baseline:
+  master_brief: v0.2
+  protocol: v0.1
+  registry_revision: v0.4
+candidates:
+- local_id: c01
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Shure SM57
+  claim_type: frequency_range
+  claim: 标称频率范围 40–15000 Hz
+  extracted_fields:
+    range_hz:
+    - 40
+    - 15000
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 实体器材或真实拾音；不自动适用数字模型
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e01
+    existing_source_id: DS-054
+    source_name: SM57 User Guide
+    canonical_url: https://www.shure.com/en-US/docs/guide/SM57
+    publisher: Shure
+    title: SM57 User Guide
+    item_url_or_observation_ref: https://www.shure.com/en-US/docs/guide/SM57
+    locator: Specifications
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 标称频率范围 40–15000 Hz
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c02
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Sennheiser MD 421-II
+  claim_type: frequency_range
+  claim: 标称频率范围 30–17000 Hz
+  extracted_fields:
+    range_hz:
+    - 30
+    - 17000
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 实体器材或真实拾音；不自动适用数字模型
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e02
+    existing_source_id: DS-055
+    source_name: MD 421-II
+    canonical_url: https://www.sennheiser.com/en-de/catalog/products/microphones/md-421-ii/md-421-ii-000984
+    publisher: Sennheiser
+    title: MD 421-II
+    item_url_or_observation_ref: https://www.sennheiser.com/en-de/catalog/products/microphones/md-421-ii/md-421-ii-000984
+    locator: Technical data
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 标称频率范围 30–17000 Hz
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c03
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Sennheiser MD 421-II
+  claim_type: control_semantics
+  claim: 五档低频衰减控制
+  extracted_fields:
+    positions: 5
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 实体器材或真实拾音；不自动适用数字模型
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e03
+    existing_source_id: DS-055
+    source_name: MD 421-II
+    canonical_url: https://www.sennheiser.com/en-de/catalog/products/microphones/md-421-ii/md-421-ii-000984
+    publisher: Sennheiser
+    title: MD 421-II
+    item_url_or_observation_ref: https://www.sennheiser.com/en-de/catalog/products/microphones/md-421-ii/md-421-ii-000984
+    locator: Bass roll-off
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 五档低频衰减控制
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c04
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Royer R-121
+  claim_type: polar_pattern
+  claim: 8 字形指向性
+  extracted_fields:
+    pattern: figure_8
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 实体器材或真实拾音；不自动适用数字模型
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e04
+    existing_source_id: DS-056
+    source_name: R-121
+    canonical_url: https://www.royerlabs.com/r-121
+    publisher: Royer Labs
+    title: R-121
+    item_url_or_observation_ref: https://www.royerlabs.com/r-121
+    locator: Specifications
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 8 字形指向性
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c05
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Royer R-121
+  claim_type: frequency_range
+  claim: 频率响应 30–15000 Hz，±3 dB
+  extracted_fields:
+    range_hz:
+    - 30
+    - 15000
+    tolerance_db: 3
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 实体器材或真实拾音；不自动适用数字模型
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e05
+    existing_source_id: DS-056
+    source_name: R-121
+    canonical_url: https://www.royerlabs.com/r-121
+    publisher: Royer Labs
+    title: R-121
+    item_url_or_observation_ref: https://www.royerlabs.com/r-121
+    locator: Specifications
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 频率响应 30–15000 Hz，±3 dB
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c06
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: 吉他音箱拾音
+  claim_type: position_semantics
+  claim: 从中心向锥盆边缘移动通常减少明亮度
+  extracted_fields:
+    direction: center_to_edge
+    brightness: usually_decreases
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 实体器材或真实拾音；不自动适用数字模型
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e06
+    existing_source_id: DS-057
+    source_name: Recording Electric Guitar
+    canonical_url: https://www.royerlabs.com/recording-electric-guitar
+    publisher: Royer Labs
+    title: Recording Electric Guitar
+    item_url_or_observation_ref: https://www.royerlabs.com/recording-electric-guitar
+    locator: Mic placement
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 从中心向锥盆边缘移动通常减少明亮度
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c07
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: 铝带麦克风
+  claim_type: distance_semantics
+  claim: 近距离可能出现明显低频增强
+  extracted_fields:
+    phenomenon: proximity_effect
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 实体器材或真实拾音；不自动适用数字模型
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e07
+    existing_source_id: DS-058
+    source_name: Royer FAQ
+    canonical_url: https://www.royerlabs.com/faqs
+    publisher: Royer Labs
+    title: Royer FAQ
+    item_url_or_observation_ref: https://www.royerlabs.com/faqs
+    locator: Proximity effect
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 近距离可能出现明显低频增强
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。

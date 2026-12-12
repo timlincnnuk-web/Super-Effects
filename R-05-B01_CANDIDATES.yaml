@@ -1,0 +1,1621 @@
+task_id: R-05
+batch_id: R-05-B01
+researcher: ChatGPT / 研究归档
+submitted_on: '2026-12-12'
+baseline:
+  master_brief: v0.2
+  protocol: v0.1
+  registry_revision: v0.4
+candidates:
+- local_id: c01
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: QC Green 808
+  claim_type: parameter_spec_candidate
+  claim: Overdrive 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Overdrive
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e01
+    existing_source_id: DS-083
+    source_name: Green 808 Wiki
+    canonical_url: https://quadcortex.wiki/Green_808_-_Ibanez_TS-808
+    publisher: Quad Cortex Wiki
+    title: Green 808 Wiki
+    item_url_or_observation_ref: https://quadcortex.wiki/Green_808_-_Ibanez_TS-808
+    locator: Digital device parameters
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Overdrive 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c02
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: QC Green 808
+  claim_type: parameter_spec_candidate
+  claim: Tone 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Tone
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e02
+    existing_source_id: DS-083
+    source_name: Green 808 Wiki
+    canonical_url: https://quadcortex.wiki/Green_808_-_Ibanez_TS-808
+    publisher: Quad Cortex Wiki
+    title: Green 808 Wiki
+    item_url_or_observation_ref: https://quadcortex.wiki/Green_808_-_Ibanez_TS-808
+    locator: Digital device parameters
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Tone 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c03
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: QC Green 808
+  claim_type: parameter_spec_candidate
+  claim: Level 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Level
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e03
+    existing_source_id: DS-083
+    source_name: Green 808 Wiki
+    canonical_url: https://quadcortex.wiki/Green_808_-_Ibanez_TS-808
+    publisher: Quad Cortex Wiki
+    title: Green 808 Wiki
+    item_url_or_observation_ref: https://quadcortex.wiki/Green_808_-_Ibanez_TS-808
+    locator: Digital device parameters
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Level 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c04
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix Minotaur Mono
+  claim_type: parameter_spec_candidate
+  claim: Gain 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Gain
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+    observedValue: 4.2
+    observedValueType: historical_manual_example
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e04
+    existing_source_id: DS-082
+    source_name: HX Edit 3.50 Pilot Guide
+    canonical_url: https://line6.com/data/6/0a020a411634063910b120bef1/application/pdf/HX%2520Edit%2520Pilots%2520Guide%25203.50%2520-%2520English%2520.pdf
+    publisher: Line 6
+    title: HX Edit 3.50 Pilot Guide
+    item_url_or_observation_ref: https://line6.com/data/6/0a020a411634063910b120bef1/application/pdf/HX%2520Edit%2520Pilots%2520Guide%25203.50%2520-%2520English%2520.pdf
+    locator: 历史 HX Edit 3.50 第36页示例（页码与数字待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: Gain 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c05
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix Minotaur Mono
+  claim_type: parameter_spec_candidate
+  claim: Tone 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Tone
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+    observedValue: 5.3
+    observedValueType: historical_manual_example
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e05
+    existing_source_id: DS-082
+    source_name: HX Edit 3.50 Pilot Guide
+    canonical_url: https://line6.com/data/6/0a020a411634063910b120bef1/application/pdf/HX%2520Edit%2520Pilots%2520Guide%25203.50%2520-%2520English%2520.pdf
+    publisher: Line 6
+    title: HX Edit 3.50 Pilot Guide
+    item_url_or_observation_ref: https://line6.com/data/6/0a020a411634063910b120bef1/application/pdf/HX%2520Edit%2520Pilots%2520Guide%25203.50%2520-%2520English%2520.pdf
+    locator: 历史 HX Edit 3.50 第36页示例（页码与数字待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: Tone 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c06
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix Minotaur Mono
+  claim_type: parameter_spec_candidate
+  claim: Level 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Level
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+    observedValue: 6.0
+    observedValueType: historical_manual_example
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e06
+    existing_source_id: DS-082
+    source_name: HX Edit 3.50 Pilot Guide
+    canonical_url: https://line6.com/data/6/0a020a411634063910b120bef1/application/pdf/HX%2520Edit%2520Pilots%2520Guide%25203.50%2520-%2520English%2520.pdf
+    publisher: Line 6
+    title: HX Edit 3.50 Pilot Guide
+    item_url_or_observation_ref: https://line6.com/data/6/0a020a411634063910b120bef1/application/pdf/HX%2520Edit%2520Pilots%2520Guide%25203.50%2520-%2520English%2520.pdf
+    locator: 历史 HX Edit 3.50 第36页示例（页码与数字待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: Level 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c07
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix Scream 808
+  claim_type: data_gap
+  claim: 历史第三方示例称存在 Gain、Tone、Level；原始资料 URL 尚未定位。
+  extracted_fields:
+    candidateNames:
+    - Gain
+    - Tone
+    - Level
+    range: null
+    step: null
+    factoryDefault: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e07
+    existing_source_id: DS-003
+    source_name: Helix Model Catalog
+    canonical_url: https://github.com/ociadi/helix-model-catalog
+    publisher: ociadi
+    title: Helix Model Catalog
+    item_url_or_observation_ref: https://github.com/ociadi/helix-model-catalog
+    locator: README 数据结构；不能直接支持三个参数名称，待原始 JSON 核对
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: D
+    summary: 历史第三方示例称存在 Gain、Tone、Level；原始资料 URL 尚未定位。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c08
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Helix Scream 808
+  claim_type: vendor_model_id
+  claim: 第三方 Viewer 模型 ID 候选：HD2_DistScream808
+  extracted_fields:
+    vendorModelId: HD2_DistScream808
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e08
+    existing_source_id: DS-081
+    source_name: Helix Preset Viewer
+    canonical_url: https://github.com/dbagchee/helix-preset-viewer/blob/master/index.html
+    publisher: dbagchee
+    title: Helix Preset Viewer
+    item_url_or_observation_ref: https://github.com/dbagchee/helix-preset-viewer/blob/master/index.html
+    locator: index.html 模型映射，commit 未锁定
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 第三方 Viewer 模型 ID 候选：HD2_DistScream808
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c09
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Helix Minotaur
+  claim_type: vendor_model_id
+  claim: 第三方 Viewer 模型 ID 候选：HD2_DistMinotaur
+  extracted_fields:
+    vendorModelId: HD2_DistMinotaur
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e09
+    existing_source_id: DS-081
+    source_name: Helix Preset Viewer
+    canonical_url: https://github.com/dbagchee/helix-preset-viewer/blob/master/index.html
+    publisher: dbagchee
+    title: Helix Preset Viewer
+    item_url_or_observation_ref: https://github.com/dbagchee/helix-preset-viewer/blob/master/index.html
+    locator: index.html 模型映射，commit 未锁定
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 第三方 Viewer 模型 ID 候选：HD2_DistMinotaur
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c10
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Helix Stupor OD
+  claim_type: vendor_model_id
+  claim: 第三方 Viewer 模型 ID 候选：HD2_DistStuporOD
+  extracted_fields:
+    vendorModelId: HD2_DistStuporOD
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e10
+    existing_source_id: DS-081
+    source_name: Helix Preset Viewer
+    canonical_url: https://github.com/dbagchee/helix-preset-viewer/blob/master/index.html
+    publisher: dbagchee
+    title: Helix Preset Viewer
+    item_url_or_observation_ref: https://github.com/dbagchee/helix-preset-viewer/blob/master/index.html
+    locator: index.html 模型映射，commit 未锁定
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 第三方 Viewer 模型 ID 候选：HD2_DistStuporOD
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c11
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Helix Compulsive Drive
+  claim_type: vendor_model_id
+  claim: 第三方 Viewer 模型 ID 候选：HD2_DistCompulsiveDrive
+  extracted_fields:
+    vendorModelId: HD2_DistCompulsiveDrive
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e11
+    existing_source_id: DS-081
+    source_name: Helix Preset Viewer
+    canonical_url: https://github.com/dbagchee/helix-preset-viewer/blob/master/index.html
+    publisher: dbagchee
+    title: Helix Preset Viewer
+    item_url_or_observation_ref: https://github.com/dbagchee/helix-preset-viewer/blob/master/index.html
+    locator: index.html 模型映射，commit 未锁定
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 第三方 Viewer 模型 ID 候选：HD2_DistCompulsiveDrive
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c12
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: QC Myth Drive
+  claim_type: data_gap
+  claim: 社区页面描述的是实体原型，数字参数未确认。
+  extracted_fields:
+    originalControlNames:
+    - Gain
+    - Treble
+    - Output
+    digitalParameters: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e12
+    existing_source_id: DS-084
+    source_name: Myth Drive Wiki
+    canonical_url: https://quadcortex.wiki/Myth_Drive
+    publisher: Quad Cortex Wiki
+    title: Myth Drive Wiki
+    item_url_or_observation_ref: https://quadcortex.wiki/Myth_Drive
+    locator: The original
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 社区页面描述的是实体原型，数字参数未确认。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c13
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: QC Chief SD1
+  claim_type: data_gap
+  claim: 社区页面描述的是实体原型，数字参数未确认。
+  extracted_fields:
+    originalControlNames:
+    - Drive
+    - Tone
+    - Level
+    digitalParameters: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e13
+    existing_source_id: DS-085
+    source_name: Chief SD1 Wiki
+    canonical_url: https://quadcortex.wiki/Chief_SD1
+    publisher: Quad Cortex Wiki
+    title: Chief SD1 Wiki
+    item_url_or_observation_ref: https://quadcortex.wiki/Chief_SD1
+    locator: The original
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 社区页面描述的是实体原型，数字参数未确认。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c14
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix Deluxe Comp
+  claim_type: parameter_spec_candidate
+  claim: Threshold 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Threshold
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e14
+    existing_source_id: DS-086
+    source_name: Compressors Explained
+    canonical_url: https://line6.com/support/topic/23488-compressors-explained/
+    publisher: Line 6 Community
+    title: Compressors Explained
+    item_url_or_observation_ref: https://line6.com/support/topic/23488-compressors-explained/
+    locator: 社区压缩模块讨论
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Threshold 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c15
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix Deluxe Comp
+  claim_type: parameter_spec_candidate
+  claim: Ratio 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Ratio
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e15
+    existing_source_id: DS-086
+    source_name: Compressors Explained
+    canonical_url: https://line6.com/support/topic/23488-compressors-explained/
+    publisher: Line 6 Community
+    title: Compressors Explained
+    item_url_or_observation_ref: https://line6.com/support/topic/23488-compressors-explained/
+    locator: 社区压缩模块讨论
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Ratio 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c16
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix Deluxe Comp
+  claim_type: parameter_spec_candidate
+  claim: Attack 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Attack
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e16
+    existing_source_id: DS-086
+    source_name: Compressors Explained
+    canonical_url: https://line6.com/support/topic/23488-compressors-explained/
+    publisher: Line 6 Community
+    title: Compressors Explained
+    item_url_or_observation_ref: https://line6.com/support/topic/23488-compressors-explained/
+    locator: 社区压缩模块讨论
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Attack 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c17
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix Deluxe Comp
+  claim_type: parameter_spec_candidate
+  claim: Release 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Release
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e17
+    existing_source_id: DS-086
+    source_name: Compressors Explained
+    canonical_url: https://line6.com/support/topic/23488-compressors-explained/
+    publisher: Line 6 Community
+    title: Compressors Explained
+    item_url_or_observation_ref: https://line6.com/support/topic/23488-compressors-explained/
+    locator: 社区压缩模块讨论
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Release 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c18
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix Deluxe Comp
+  claim_type: parameter_spec_candidate
+  claim: Knee 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Knee
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e18
+    existing_source_id: DS-086
+    source_name: Compressors Explained
+    canonical_url: https://line6.com/support/topic/23488-compressors-explained/
+    publisher: Line 6 Community
+    title: Compressors Explained
+    item_url_or_observation_ref: https://line6.com/support/topic/23488-compressors-explained/
+    locator: 社区压缩模块讨论
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Knee 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c19
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix Deluxe Comp
+  claim_type: parameter_spec_candidate
+  claim: Mix 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Mix
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e19
+    existing_source_id: DS-086
+    source_name: Compressors Explained
+    canonical_url: https://line6.com/support/topic/23488-compressors-explained/
+    publisher: Line 6 Community
+    title: Compressors Explained
+    item_url_or_observation_ref: https://line6.com/support/topic/23488-compressors-explained/
+    locator: 社区压缩模块讨论
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Mix 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c20
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix Deluxe Comp
+  claim_type: parameter_spec_candidate
+  claim: Level 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Level
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e20
+    existing_source_id: DS-086
+    source_name: Compressors Explained
+    canonical_url: https://line6.com/support/topic/23488-compressors-explained/
+    publisher: Line 6 Community
+    title: Compressors Explained
+    item_url_or_observation_ref: https://line6.com/support/topic/23488-compressors-explained/
+    locator: 社区压缩模块讨论
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Level 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c21
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix LA Studio Comp
+  claim_type: parameter_spec_candidate
+  claim: PeakReduction 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: PeakReduction
+    vendorParameterId: null
+    nativeRange:
+    - 0
+    - 1
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e21
+    existing_source_id: DS-080
+    source_name: TonePush Opcode Dictionary
+    canonical_url: https://docs.tonepush.rocks/opcodes/
+    publisher: TonePush
+    title: TonePush Opcode Dictionary
+    item_url_or_observation_ref: https://docs.tonepush.rocks/opcodes/
+    locator: 第三方通信/内部参数观察
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: PeakReduction 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c22
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix LA Studio Comp
+  claim_type: parameter_spec_candidate
+  claim: Gain 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Gain
+    vendorParameterId: null
+    nativeRange:
+    - 0
+    - 1
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e22
+    existing_source_id: DS-080
+    source_name: TonePush Opcode Dictionary
+    canonical_url: https://docs.tonepush.rocks/opcodes/
+    publisher: TonePush
+    title: TonePush Opcode Dictionary
+    item_url_or_observation_ref: https://docs.tonepush.rocks/opcodes/
+    locator: 第三方通信/内部参数观察
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Gain 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c23
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix LA Studio Comp
+  claim_type: parameter_spec_candidate
+  claim: Mix 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Mix
+    vendorParameterId: null
+    nativeRange:
+    - 0
+    - 1
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e23
+    existing_source_id: DS-080
+    source_name: TonePush Opcode Dictionary
+    canonical_url: https://docs.tonepush.rocks/opcodes/
+    publisher: TonePush
+    title: TonePush Opcode Dictionary
+    item_url_or_observation_ref: https://docs.tonepush.rocks/opcodes/
+    locator: 第三方通信/内部参数观察
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Mix 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c24
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix LA Studio Comp
+  claim_type: parameter_spec_candidate
+  claim: Level 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Level
+    vendorParameterId: null
+    nativeRange:
+    - -120
+    - 12
+    displayRange: null
+    displayScale: null
+    unit: dB
+    step: 0.1
+    factoryDefault: null
+    allowedValues: null
+    origin: unknown
+    stepEvidence: third_party_editor_observation
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e24
+    existing_source_id: DS-080
+    source_name: TonePush Opcode Dictionary
+    canonical_url: https://docs.tonepush.rocks/opcodes/
+    publisher: TonePush
+    title: TonePush Opcode Dictionary
+    item_url_or_observation_ref: https://docs.tonepush.rocks/opcodes/
+    locator: 第三方通信/内部参数观察
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Level 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c25
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix LA Studio Comp
+  claim_type: parameter_spec_candidate
+  claim: Type 参数候选；仅按证据范围保留字段。
+  extracted_fields:
+    displayName: Type
+    vendorParameterId: null
+    nativeRange: null
+    displayRange: null
+    displayScale: null
+    unit: null
+    step: null
+    factoryDefault: null
+    allowedValues:
+    - false
+    - true
+    origin: unknown
+    dataType: boolean
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 目标 SKU/固件/变体待核；示例值不等于出厂默认
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e25
+    existing_source_id: DS-080
+    source_name: TonePush Opcode Dictionary
+    canonical_url: https://docs.tonepush.rocks/opcodes/
+    publisher: TonePush
+    title: TonePush Opcode Dictionary
+    item_url_or_observation_ref: https://docs.tonepush.rocks/opcodes/
+    locator: 第三方通信/内部参数观察
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Type 参数候选；仅按证据范围保留字段。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c26
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix 3.50 新版 Guitar Cab
+  claim_type: range
+  claim: Distance 范围 1–12 英寸
+  extracted_fields:
+    displayName: Distance
+    displayRange:
+    - 1
+    - 12
+    unit: in
+  scope:
+    device_sku: null
+    firmware: 3.50（资料版本，非实机固件）
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e26
+    existing_source_id: DS-060
+    source_name: Helix firmware release notes
+    canonical_url: https://line6.com/software/index.html?hardware=Helix&name=Flash+Memory&os=All&submit_form=set
+    publisher: Line 6
+    title: Helix firmware release notes
+    item_url_or_observation_ref: https://line6.com/software/index.html?hardware=Helix&name=Flash+Memory&os=All&submit_form=set
+    locator: 3.50 New Guitar Cabs
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: Distance 范围 1–12 英寸
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c27
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix 3.50 新版 Guitar Cab
+  claim_type: step
+  claim: Distance 步进 0.25 英寸
+  extracted_fields:
+    displayName: Distance
+    step: 0.25
+    unit: in
+  scope:
+    device_sku: null
+    firmware: 3.50（资料版本，非实机固件）
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e27
+    existing_source_id: DS-060
+    source_name: Helix firmware release notes
+    canonical_url: https://line6.com/software/index.html?hardware=Helix&name=Flash+Memory&os=All&submit_form=set
+    publisher: Line 6
+    title: Helix firmware release notes
+    item_url_or_observation_ref: https://line6.com/software/index.html?hardware=Helix&name=Flash+Memory&os=All&submit_form=set
+    locator: 3.50 New Guitar Cabs
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: Distance 步进 0.25 英寸
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c28
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix 3.50 新版 Guitar Cab
+  claim_type: enum
+  claim: Angle 支持 0° / 45°
+  extracted_fields:
+    displayName: Angle
+    allowedValues:
+    - 0
+    - 45
+    unit: deg
+  scope:
+    device_sku: null
+    firmware: 3.50（资料版本，非实机固件）
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e28
+    existing_source_id: DS-060
+    source_name: Helix firmware release notes
+    canonical_url: https://line6.com/software/index.html?hardware=Helix&name=Flash+Memory&os=All&submit_form=set
+    publisher: Line 6
+    title: Helix firmware release notes
+    item_url_or_observation_ref: https://line6.com/software/index.html?hardware=Helix&name=Flash+Memory&os=All&submit_form=set
+    locator: 3.50 New Guitar Cabs
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: Angle 支持 0° / 45°
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c29
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Helix 421 Dynamic
+  claim_type: modeled_on
+  claim: 官方目录历史线索：原型 MD 421-U，并非已证实为 MD 421-II。
+  extracted_fields:
+    canonicalGearCandidate: Sennheiser MD 421-U
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e29
+    existing_source_id: DS-004
+    source_name: Line 6 Models List
+    canonical_url: https://cdn.line6.com/helix-models/
+    publisher: Line 6
+    title: Line 6 Models List
+    item_url_or_observation_ref: https://cdn.line6.com/helix-models/
+    locator: Cab microphone listing / firmware notes
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 官方目录历史线索：原型 MD 421-U，并非已证实为 MD 421-II。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c30
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix HX Edit
+  claim_type: default_semantics
+  claim: 用户默认值与厂商默认值应分别记录。
+  extracted_fields:
+    defaultTypes:
+    - factory
+    - user
+    - preset
+    - suggested
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e30
+    existing_source_id: DS-082
+    source_name: HX Edit 3.50 Pilot Guide
+    canonical_url: https://line6.com/data/6/0a020a411634063910b120bef1/application/pdf/HX%2520Edit%2520Pilots%2520Guide%25203.50%2520-%2520English%2520.pdf
+    publisher: Line 6
+    title: HX Edit 3.50 Pilot Guide
+    item_url_or_observation_ref: https://line6.com/data/6/0a020a411634063910b120bef1/application/pdf/HX%2520Edit%2520Pilots%2520Guide%25203.50%2520-%2520English%2520.pdf
+    locator: User Defaults
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 用户默认值与厂商默认值应分别记录。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c31
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: QC Chief CS3
+  claim_type: data_gap
+  claim: 尚无完整数字参数规格。
+  extracted_fields:
+    parameters: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e31
+    existing_source_id: DS-002
+    source_name: Neural DSP Device List
+    canonical_url: https://neuraldsp.com/device-list
+    publisher: Neural DSP
+    title: Neural DSP Device List
+    item_url_or_observation_ref: https://neuraldsp.com/device-list
+    locator: 模块目录，仅用于定位
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 尚无完整数字参数规格。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c32
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: QC VCA Comp
+  claim_type: data_gap
+  claim: 尚无完整数字参数规格。
+  extracted_fields:
+    parameters: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e32
+    existing_source_id: DS-002
+    source_name: Neural DSP Device List
+    canonical_url: https://neuraldsp.com/device-list
+    publisher: Neural DSP
+    title: Neural DSP Device List
+    item_url_or_observation_ref: https://neuraldsp.com/device-list
+    locator: 模块目录，仅用于定位
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 尚无完整数字参数规格。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c33
+  categories:
+  - C
+  dataset: parameter_specs
+  existing_entity_id: null
+  entity: Helix Stupor OD
+  claim_type: data_gap
+  claim: 尚无完整数字参数规格。
+  extracted_fields:
+    parameters: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e33
+    existing_source_id: DS-004
+    source_name: Line 6 Models List
+    canonical_url: https://cdn.line6.com/helix-models/
+    publisher: Line 6
+    title: Line 6 Models List
+    item_url_or_observation_ref: https://cdn.line6.com/helix-models/
+    locator: 模块目录，仅用于定位
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 尚无完整数字参数规格。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。

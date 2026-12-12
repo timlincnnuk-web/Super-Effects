@@ -1,0 +1,577 @@
+task_id: R-03
+batch_id: R-03-B01
+researcher: ChatGPT / Codex，延续「数据库检索与建设」专项会话
+submitted_on: '2026-12-12'
+baseline:
+  master_brief: v0.2
+  protocol: v0.1
+  registry_revision: v0.3
+candidates:
+- local_id: c01
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Dumble Overdrive Special
+  claim_type: design_intent
+  claim: Dumble 将丰富谐波列为 Overdrive Special 前级后信号处理的设计目标。
+  extracted_fields:
+    design_goal: harmonic_richness
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      context: 设计者回顾 Explosion 演变为 Overdrive Special 的过程
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e01
+    existing_source_id: DS-030
+    source_name: Guitar Player · Dumble 1985 设计者采访
+    canonical_url: https://www.guitarplayer.com/gear/when-the-air-becomes-electric-thats-the-right-sound-howard-alexander-dumbles-1985-guitar-player-interview-in-full
+    publisher: Guitar Player
+    title: Howard Alexander Dumble’s 1985 ‘Guitar Player’ Interview in Full
+    item_url_or_observation_ref: https://www.guitarplayer.com/gear/when-the-air-becomes-electric-thats-the-right-sound-howard-alexander-dumbles-1985-guitar-player-interview-in-full
+    locator: 问答：What changes did the Explosion undergo before it became the Overdrive Special?
+    revision_or_commit: 1985 年原采访，Guitar Player 网站重刊
+    checked_on: '2026-12-12'
+    method: 历史会话提供线索，原引用 URL 未知；本次独立找到并打开对应材料核对主张。
+    grade_proposed: A
+    summary: Dumble 解释其沿用前级后信号处理思路，希望获得更丰富的谐波。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 未定位该设计目标对应的具体电路修订或实测数据。
+  - 既有器材 ID 或目标实机 SKU 待主控核对。
+  next_action: 研究主控核对采访的原刊定位和变体范围。
+- local_id: c02
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Dumble Overdrive Special
+  claim_type: input_response
+  claim: Dumble 表示，不同吉他的输入会使其 Overdrive Special 呈现不同响应。
+  extracted_fields:
+    input_factor: guitar
+    response: varies_with_guitar
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      context: 设计者谈到为 David Lindley 调配吉他和音箱
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e02
+    existing_source_id: DS-030
+    source_name: Guitar Player · Dumble 1985 设计者采访
+    canonical_url: https://www.guitarplayer.com/gear/when-the-air-becomes-electric-thats-the-right-sound-howard-alexander-dumbles-1985-guitar-player-interview-in-full
+    publisher: Guitar Player
+    title: Howard Alexander Dumble’s 1985 ‘Guitar Player’ Interview in Full
+    item_url_or_observation_ref: https://www.guitarplayer.com/gear/when-the-air-becomes-electric-thats-the-right-sound-howard-alexander-dumbles-1985-guitar-player-interview-in-full
+    locator: 问答：Lindley 提到 Dumble 借用他的吉他和音箱以匹配声音
+    revision_or_commit: 1985 年原采访，Guitar Player 网站重刊
+    checked_on: '2026-12-12'
+    method: 历史会话提供线索，原引用 URL 未知；本次独立找到并打开对应材料核对主张。
+    grade_proposed: A
+    summary: 设计者说，为了达到某些效果，他需要用乐手自己的吉他调配。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 未指定样本序列号、具体拾音器、旋钮设定或响应量。
+  - 既有器材 ID 或目标实机 SKU 待主控核对。
+  next_action: 研究主控找已确证变体及带输入条件的观察。
+- local_id: c03
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Dumble Overdrive Special，序列号 0128
+  claim_type: tone_trait
+  claim: MusicRadar 评测作者听到 0128 样机在过载段落仍有清晰的音符表现。
+  extracted_fields:
+    tagId: note_clarity
+    observation_by: MusicRadar 评测作者
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      serial_number: 0128
+      channel_mode: overdrive
+      observation_scope: 文中作者的试听段落
+  claim_status: observed
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e03
+    existing_source_id: DS-031
+    source_name: 'MusicRadar · Dumble ODS #0128 实机评测'
+    canonical_url: https://www.musicradar.com/news/rumble-with-the-dumble-up-close-with-an-overdrive-special
+    publisher: MusicRadar
+    title: 'Rumble with the Dumble: up close with an Overdrive Special'
+    item_url_or_observation_ref: https://www.musicradar.com/news/rumble-with-the-dumble-up-close-with-an-overdrive-special
+    locator: 评测第 4/8 段末，作者切入过载后的试听叙述
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 历史会话提供线索，原引用 URL 未知；本次独立找到并打开对应材料核对主张。
+    grade_proposed: B
+    summary: 作者描述该段在厚重增益下仍具清晰度及音符轮廓。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 文档修订未知。该段的量化增益、完整可复现设定及项目独立试听待补。
+  - 既有器材 ID 或目标实机 SKU 待主控核对。
+  next_action: 领域负责人复核该段素材及试听条件。
+- local_id: c04
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: MESA/Boogie Lone Star 50/100 W
+  claim_type: tone_trait
+  claim: 手册称 Gain 处于 11:15–2:00 中段时，起音保有表现力。
+  extracted_fields:
+    control: Gain
+    setting_region: middle
+    clock_position_start: '11:15'
+    clock_position_end: '2:00'
+    attack: expressive
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      setting_basis: 实体旋钮的钟面方向
+      channels:
+      - '1'
+      - '2'
+      controls_scope: 手册单独讨论 Gain 时的描述
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e04
+    existing_source_id: DS-032
+    source_name: MESA/Boogie Lone Star 50/100 W 官方手册
+    canonical_url: https://mesa-boogie.imgix.net/media/User%20Manuals/Lonestar.pdf
+    publisher: MESA/Boogie
+    title: Lone Star Owner’s Manual
+    item_url_or_observation_ref: https://mesa-boogie.imgix.net/media/User%20Manuals/Lonestar.pdf#page=10
+    locator: 印刷页 6 / PDF 第 10 页，GAIN → Middle
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 历史会话列有完整直链；本次重新打开原厂 PDF 核对页码和主张。
+    grade_proposed: A
+    summary: 原厂在中等 Gain 段落将起音描述为有表现力。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 手册修订号及受测实机条件未知。起音描述为定性。
+  - 既有器材 ID 或目标实机 SKU 待主控核对。
+  next_action: 领域负责人按 50/100 W 变体复核拨弦起音。
+- local_id: c05
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: MESA/Boogie Lone Star 50/100 W
+  claim_type: tone_trait
+  claim: 手册称 Gain 处于 2:15–5:00 高段时，起音趋于柔和。
+  extracted_fields:
+    control: Gain
+    setting_region: high
+    clock_position_start: '2:15'
+    clock_position_end: '5:00'
+    tagId: soft_attack
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      setting_basis: 实体旋钮的钟面方向
+      controls_scope: 手册单独讨论 Gain 时的描述
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e05
+    existing_source_id: DS-032
+    source_name: MESA/Boogie Lone Star 50/100 W 官方手册
+    canonical_url: https://mesa-boogie.imgix.net/media/User%20Manuals/Lonestar.pdf
+    publisher: MESA/Boogie
+    title: Lone Star Owner’s Manual
+    item_url_or_observation_ref: https://mesa-boogie.imgix.net/media/User%20Manuals/Lonestar.pdf#page=10
+    locator: 印刷页 6 / PDF 第 10 页，GAIN → High
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 历史会话列有完整直链；本次重新打开原厂 PDF 核对页码和主张。
+    grade_proposed: A
+    summary: 原厂把起音柔化记为高 Gain 区域的表现。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 手册修订号及受测实机条件未知。起音描述为定性。
+  - 既有器材 ID 或目标实机 SKU 待主控核对。
+  next_action: 领域负责人以同一输入和搭配试听中段与高段的起音。
+- local_id: c06
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: MESA/Boogie Lone Star 50/100 W
+  claim_type: control_semantics
+  claim: Channel 2 处于 DRIVE 时，该开关接入额外过载增益级。
+  extracted_fields:
+    control: Drive / Clean
+    active_position: Drive
+    function: engages_extra_overdrive_gain_stages
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      channel: '2'
+      switch_position: DRIVE
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e06
+    existing_source_id: DS-032
+    source_name: MESA/Boogie Lone Star 50/100 W 官方手册
+    canonical_url: https://mesa-boogie.imgix.net/media/User%20Manuals/Lonestar.pdf
+    publisher: MESA/Boogie
+    title: Lone Star Owner’s Manual
+    item_url_or_observation_ref: https://mesa-boogie.imgix.net/media/User%20Manuals/Lonestar.pdf#page=9
+    locator: 印刷页 5 / PDF 第 9 页，DRIVE / CLEAN
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 历史会话列有完整直链；本次重新打开原厂 PDF 核对页码和主张。
+    grade_proposed: A
+    summary: 原厂说明 DRIVE 将额外的电子管级接入常规节奏电路之前。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 手册修订号和精确硬件批次未知。
+  - 既有器材 ID 或目标实机 SKU 待主控核对。
+  next_action: 研究主控核对目标机头的面板版次，R-05 独立检查数字模型。
+- local_id: c07
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: MESA/Boogie Mark I Reissue
+  claim_type: control_interaction
+  claim: 使用 Input 1 时，Volume 1 与 Volume 2 调节串联的前级增益。
+  extracted_fields:
+    source_control: Volume 1
+    related_control: Volume 2
+    relationship: cascaded_preamp_gain
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      input: Input 1
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e07
+    existing_source_id: DS-033
+    source_name: MESA/Boogie Mark I Reissue 官方手册
+    canonical_url: https://mesa-boogie.imgix.net/media/User%20Manuals/Mark1%20Reissue.pdf
+    publisher: MESA/Boogie
+    title: Mark 1 Re-Issue Owner’s Manual
+    item_url_or_observation_ref: https://mesa-boogie.imgix.net/media/User%20Manuals/Mark1%20Reissue.pdf#page=6
+    locator: 印刷页 2 / PDF 第 6 页，INPUT 1
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 历史会话列有完整直链；本次重新打开原厂 PDF 核对页码和主张。
+    grade_proposed: A
+    summary: 原厂说明 Input 1 串入 Input 2 的通路，可组合调节两个增益控制。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 手册修订号和精确硬件批次未知。
+  - 既有器材 ID 或目标实机 SKU 待主控核对。
+  next_action: 研究主控确认数据范围限 Mark I Reissue 的 Input 1。
+- local_id: c08
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: MESA/Boogie Mark I Reissue
+  claim_type: control_interaction
+  claim: 较高的 Treble 设定会削弱 Bass 旋钮的调节作用。
+  extracted_fields:
+    source_control: Treble
+    affected_control: Bass
+    relationship: higher_source_reduces_target_effectiveness
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      source_setting: Treble 较高
+      circuit: 实体前级音色电路
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e08
+    existing_source_id: DS-033
+    source_name: MESA/Boogie Mark I Reissue 官方手册
+    canonical_url: https://mesa-boogie.imgix.net/media/User%20Manuals/Mark1%20Reissue.pdf
+    publisher: MESA/Boogie
+    title: Mark 1 Re-Issue Owner’s Manual
+    item_url_or_observation_ref: https://mesa-boogie.imgix.net/media/User%20Manuals/Mark1%20Reissue.pdf#page=6
+    locator: 印刷页 2 / PDF 第 6 页，TREBLE
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 历史会话列有完整直链；本次重新打开原厂 PDF 核对页码和主张。
+    grade_proposed: A
+    summary: 原厂将 Bass 控制的作用程度与 Treble 设置关联。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 手册修订号、定量阈值及受测条件未知。
+  - 既有器材 ID 或目标实机 SKU 待主控核对。
+  next_action: 领域负责人验证控制交互；主控另立 Middle 候选。
+- local_id: c09
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: MESA/Boogie Mark IIC+ Head 现代复刻版
+  claim_type: gain_structure
+  claim: 现代复刻 Mark IIC+ Head 的 Lead 模式采用串联高增益结构。
+  extracted_fields:
+    mode: Lead
+    gain_topology: cascaded_high_gain
+  scope:
+    device_sku: 2.MCP.AB
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      mode: Lead
+      variant: 现代复刻 Head 2.MCP.AB
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e09
+    existing_source_id: DS-034
+    source_name: MESA/Boogie Mark IIC+ Head 复刻官方规格
+    canonical_url: https://www.gibson.com/products/mesa-boogie-mark-iic-head
+    publisher: MESA/Boogie（Gibson）
+    title: MESA/Boogie Mark IIC+ Head
+    item_url_or_observation_ref: https://www.gibson.com/products/mesa-boogie-mark-iic-head
+    locator: Amp Specifications → Quick overview → Mode Voicings Styles → LEAD
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 历史会话提供线索，原引用 URL 未知；本次独立找到并打开对应材料核对主张。
+    grade_proposed: A
+    summary: 产品规格把 Volume 1 说明为初始增益控制，Lead Drive 调节后续增益。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 网页未列文档修订号。历史原版的增益配置由独立资料核查。
+  next_action: 研究主控以同型号手册进一步确认增益结构。
+- local_id: c10
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Fender ’65 Deluxe Reverb 复刻版
+  claim_type: channel_voicing
+  claim: 手册说明 Vibrato 通道相较 Normal 通道提供更多高频提升。
+  extracted_fields:
+    channel: Vibrato
+    reference_channel: Normal
+    relative_treble_boost: more
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      comparison: 同一 Deluxe Reverb 复刻版本的两个通道
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e10
+    existing_source_id: DS-035
+    source_name: Fender ’65 Deluxe Reverb 官方操作手册
+    canonical_url: https://www.fmicassets.com/Damroot/Original/10001/021740_gamp_manual_all_revC.pdf
+    publisher: Fender
+    title: Fender ’65 Deluxe Reverb Operating Instructions
+    item_url_or_observation_ref: https://www.fmicassets.com/Damroot/Original/10001/021740_gamp_manual_all_revC.pdf#page=6
+    locator: 印刷页 6 / PDF 第 6 页，Front Panel → NOTES 最后一项
+    revision_or_commit: 021740 Rev C
+    checked_on: '2026-12-12'
+    method: 历史会话提供线索，原引用 URL 未知；本次独立找到并打开对应材料核对主张。
+    grade_proposed: A
+    summary: 英文注意事项直接比较 Vibrato 与 Normal 的高频提升。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 目标实机 SKU 及高频提升量未知。
+  - 既有器材 ID 或目标实机 SKU 待主控核对。
+  next_action: 研究主控匹配生产批次，领域负责人按相同设置对照通道。
+- local_id: c11
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Fender ’65 Twin Reverb 复刻版
+  claim_type: control_interaction
+  claim: 对应通道的 Volume 上调时，已开启的 Bright 开关所带来的高频提升减弱。
+  extracted_fields:
+    source_control: Volume
+    affected_effect: Bright boost
+    relationship: higher_volume_reduces_boost
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      channels:
+      - Normal
+      - Vibrato
+      bright: 'on'
+      device_scope: ’65 Twin Reverb 复刻版
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e11
+    existing_source_id: DS-036
+    source_name: Fender ’65 Twin Reverb 官方操作手册
+    canonical_url: https://www.fmicassets.com/Damroot/Original/10001/021730_gamp_manual_all_revE.pdf
+    publisher: Fender
+    title: Fender ’65 Twin Reverb Operating Instructions
+    item_url_or_observation_ref: https://www.fmicassets.com/Damroot/Original/10001/021730_gamp_manual_all_revE.pdf#page=6
+    locator: 印刷页 6 / PDF 第 6 页，Front Panel → NOTES {B 与 H}
+    revision_or_commit: 021730 Rev E
+    checked_on: '2026-12-12'
+    method: 历史会话提供线索，原引用 URL 未知；本次独立找到并打开对应材料核对主张。
+    grade_proposed: A
+    summary: 注意事项说明两个通道的 Bright 提升会随 Volume 增加而变弱。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 目标实机 SKU、衰减曲线及阈值未知。
+  - 既有器材 ID 或目标实机 SKU 待主控核对。
+  next_action: 领域负责人按通道记录 Bright 与 Volume 的互动。
+- local_id: c12
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Fender ’65 Deluxe Reverb 复刻版
+  claim_type: input_gain_relationship
+  claim: 同一通道内，Input 2 的输入增益比 Input 1 低 6 dB。
+  extracted_fields:
+    input: '2'
+    reference_input: '1'
+    relative_gain_db: -6
+    quantity: input_gain
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      channels:
+      - Normal
+      - Vibrato
+      comparison: 同一通道的不同输入插孔
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e12
+    existing_source_id: DS-035
+    source_name: Fender ’65 Deluxe Reverb 官方操作手册
+    canonical_url: https://www.fmicassets.com/Damroot/Original/10001/021740_gamp_manual_all_revC.pdf
+    publisher: Fender
+    title: Fender ’65 Deluxe Reverb Operating Instructions
+    item_url_or_observation_ref: https://www.fmicassets.com/Damroot/Original/10001/021740_gamp_manual_all_revC.pdf#page=6
+    locator: 印刷页 6 / PDF 第 6 页，Front Panel → NOTES {B 与 G}
+    revision_or_commit: 021740 Rev C
+    checked_on: '2026-12-12'
+    method: 历史会话提供线索，原引用 URL 未知；本次独立找到并打开对应材料核对主张。
+    grade_proposed: A
+    summary: 原厂手册为两个通道的 Input 2 都列出相对 Input 1 的 −6 dB 差值。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 目标实机 SKU、复测输入及负载条件未知。
+  - 既有器材 ID 或目标实机 SKU 待主控核对。
+  next_action: 领域负责人核对目标硬件。研究主控为 Twin Reverb 独立立证。

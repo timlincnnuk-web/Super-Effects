@@ -1,0 +1,1309 @@
+task_id: R-04
+batch_id: R-04-B01
+researcher: ChatGPT / 研究归档
+submitted_on: '2026-12-12'
+baseline:
+  master_brief: v0.2
+  protocol: v0.1
+  registry_revision: v0.4
+candidates:
+- local_id: c01
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Ibanez TS808
+  claim_type: clipping
+  claim: 对称反馈二极管削波
+  extracted_fields:
+    clipping: symmetric_feedback_diode
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e01
+    existing_source_id: DS-063
+    source_name: Tube Screamer Analysis
+    canonical_url: https://www.electrosmash.com/posts/tube-screamer-analysis/
+    publisher: ElectroSmash
+    title: Tube Screamer Analysis
+    item_url_or_observation_ref: https://www.electrosmash.com/posts/tube-screamer-analysis/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 对称反馈二极管削波
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c02
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Ibanez TS808
+  claim_type: gain_structure
+  claim: 削波级增益随频率变化
+  extracted_fields:
+    frequency_dependent_gain: true
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e02
+    existing_source_id: DS-063
+    source_name: Tube Screamer Analysis
+    canonical_url: https://www.electrosmash.com/posts/tube-screamer-analysis/
+    publisher: ElectroSmash
+    title: Tube Screamer Analysis
+    item_url_or_observation_ref: https://www.electrosmash.com/posts/tube-screamer-analysis/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 削波级增益随频率变化
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c03
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Ibanez TS808
+  claim_type: filtering
+  claim: 后续滤波参与高频塑形
+  extracted_fields:
+    filtering: post_clipping
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e03
+    existing_source_id: DS-063
+    source_name: Tube Screamer Analysis
+    canonical_url: https://www.electrosmash.com/posts/tube-screamer-analysis/
+    publisher: ElectroSmash
+    title: Tube Screamer Analysis
+    item_url_or_observation_ref: https://www.electrosmash.com/posts/tube-screamer-analysis/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 后续滤波参与高频塑形
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c04
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Ibanez TS808
+  claim_type: control
+  claim: 具有 Overdrive 控制
+  extracted_fields:
+    control: Overdrive
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e04
+    existing_source_id: DS-061
+    source_name: TS808
+    canonical_url: https://www.ibanez.com/usa/products/detail/ts808_99.html
+    publisher: Ibanez
+    title: TS808
+    item_url_or_observation_ref: https://www.ibanez.com/usa/products/detail/ts808_99.html
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 具有 Overdrive 控制
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c05
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Ibanez TS808
+  claim_type: control
+  claim: 具有 Tone 控制
+  extracted_fields:
+    control: Tone
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e05
+    existing_source_id: DS-061
+    source_name: TS808
+    canonical_url: https://www.ibanez.com/usa/products/detail/ts808_99.html
+    publisher: Ibanez
+    title: TS808
+    item_url_or_observation_ref: https://www.ibanez.com/usa/products/detail/ts808_99.html
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 具有 Tone 控制
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c06
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Ibanez TS808
+  claim_type: control
+  claim: 具有 Level 控制
+  extracted_fields:
+    control: Level
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e06
+    existing_source_id: DS-061
+    source_name: TS808
+    canonical_url: https://www.ibanez.com/usa/products/detail/ts808_99.html
+    publisher: Ibanez
+    title: TS808
+    item_url_or_observation_ref: https://www.ibanez.com/usa/products/detail/ts808_99.html
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 具有 Level 控制
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c07
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Ibanez TS9
+  claim_type: variant
+  claim: 与 TS808 存在历史输出级差异
+  extracted_fields:
+    related_model: TS808
+    difference: output_stage
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e07
+    existing_source_id: DS-064
+    source_name: Tube Screamer History
+    canonical_url: https://www.analogman.com/tshist.htm
+    publisher: Analog Man
+    title: Tube Screamer History
+    item_url_or_observation_ref: https://www.analogman.com/tshist.htm
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 与 TS808 存在历史输出级差异
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c08
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Ibanez TS9
+  claim_type: family
+  claim: 与 TS808 同属 Tube Screamer 家族
+  extracted_fields:
+    family: tube_screamer
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e08
+    existing_source_id: DS-064
+    source_name: Tube Screamer History
+    canonical_url: https://www.analogman.com/tshist.htm
+    publisher: Analog Man
+    title: Tube Screamer History
+    item_url_or_observation_ref: https://www.analogman.com/tshist.htm
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 与 TS808 同属 Tube Screamer 家族
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c09
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Klon Centaur
+  claim_type: gain_structure
+  claim: 存在多通路信号汇合
+  extracted_fields:
+    topology: parallel_signal_paths
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e09
+    existing_source_id: DS-065
+    source_name: Klon Centaur Analysis
+    canonical_url: https://electrosmash.mas-effects.com/klon-centaur-analysis
+    publisher: ElectroSmash archive
+    title: Klon Centaur Analysis
+    item_url_or_observation_ref: https://electrosmash.mas-effects.com/klon-centaur-analysis
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 存在多通路信号汇合
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c10
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Klon Centaur
+  claim_type: control_interaction
+  claim: Gain 与通路贡献联动
+  extracted_fields:
+    control: Gain
+    relationship: coupled_gain_and_blend
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e10
+    existing_source_id: DS-065
+    source_name: Klon Centaur Analysis
+    canonical_url: https://electrosmash.mas-effects.com/klon-centaur-analysis
+    publisher: ElectroSmash archive
+    title: Klon Centaur Analysis
+    item_url_or_observation_ref: https://electrosmash.mas-effects.com/klon-centaur-analysis
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: Gain 与通路贡献联动
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c11
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Klon Centaur
+  claim_type: power_topology
+  claim: 内部电压转换提高后段电路供电余量
+  extracted_fields:
+    internal_voltage_conversion: true
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e11
+    existing_source_id: DS-065
+    source_name: Klon Centaur Analysis
+    canonical_url: https://electrosmash.mas-effects.com/klon-centaur-analysis
+    publisher: ElectroSmash archive
+    title: Klon Centaur Analysis
+    item_url_or_observation_ref: https://electrosmash.mas-effects.com/klon-centaur-analysis
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 内部电压转换提高后段电路供电余量
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c12
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Klon Centaur
+  claim_type: revision
+  claim: 1995 年存在低中频响应相关修订
+  extracted_fields:
+    revision_year: 1995
+    scope: low_midrange
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e12
+    existing_source_id: DS-066
+    source_name: Bill Finnegan interview
+    canonical_url: https://www.premierguitar.com/gear/bill-finnegan-klon
+    publisher: Premier Guitar
+    title: Bill Finnegan interview
+    item_url_or_observation_ref: https://www.premierguitar.com/gear/bill-finnegan-klon
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 1995 年存在低中频响应相关修订
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c13
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: BOSS SD-1
+  claim_type: clipping
+  claim: 采用非对称削波
+  extracted_fields:
+    clipping: asymmetric
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e13
+    existing_source_id: DS-067
+    source_name: SD-1
+    canonical_url: https://www.boss.info/us/products/sd-1/
+    publisher: BOSS
+    title: SD-1
+    item_url_or_observation_ref: https://www.boss.info/us/products/sd-1/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 采用非对称削波
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c14
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: BOSS SD-1
+  claim_type: tone_trait
+  claim: 厂商描述中频聚焦
+  extracted_fields:
+    tagId: midrange_focus
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e14
+    existing_source_id: DS-067
+    source_name: SD-1
+    canonical_url: https://www.boss.info/us/products/sd-1/
+    publisher: BOSS
+    title: SD-1
+    item_url_or_observation_ref: https://www.boss.info/us/products/sd-1/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 厂商描述中频聚焦
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c15
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: BOSS SD-1
+  claim_type: tone_trait
+  claim: 厂商描述低频受控制
+  extracted_fields:
+    tagId: controlled_bass
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e15
+    existing_source_id: DS-067
+    source_name: SD-1
+    canonical_url: https://www.boss.info/us/products/sd-1/
+    publisher: BOSS
+    title: SD-1
+    item_url_or_observation_ref: https://www.boss.info/us/products/sd-1/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 厂商描述低频受控制
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c16
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: BOSS SD-1
+  claim_type: input_response
+  claim: 对吉他输入电平变化具有响应
+  extracted_fields:
+    input_factor: guitar_level
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e16
+    existing_source_id: DS-067
+    source_name: SD-1
+    canonical_url: https://www.boss.info/us/products/sd-1/
+    publisher: BOSS
+    title: SD-1
+    item_url_or_observation_ref: https://www.boss.info/us/products/sd-1/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 对吉他输入电平变化具有响应
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c17
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Fulltone OCD V2
+  claim_type: clipping
+  claim: 采用 MOSFET 削波
+  extracted_fields:
+    clipping: MOSFET
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e17
+    existing_source_id: DS-069
+    source_name: OCD V2
+    canonical_url: https://www.fulltoneusa.com/products/ocd-v2
+    publisher: Fulltone
+    title: OCD V2
+    item_url_or_observation_ref: https://www.fulltoneusa.com/products/ocd-v2
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 采用 MOSFET 削波
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c18
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Fulltone OCD V2
+  claim_type: voicing
+  claim: HP 模式增加失真
+  extracted_fields:
+    mode: HP
+    effect: more_distortion
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e18
+    existing_source_id: DS-071
+    source_name: OCD V2 manual archive
+    canonical_url: https://device.report/m/b2d2c52da8f611d0a584fc801902ab3365720e2c03c471f22909c9fa17db3bb0
+    publisher: Device.report
+    title: OCD V2 manual archive
+    item_url_or_observation_ref: https://device.report/m/b2d2c52da8f611d0a584fc801902ab3365720e2c03c471f22909c9fa17db3bb0
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: HP 模式增加失真
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c19
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Fulltone OCD V2
+  claim_type: voicing
+  claim: HP 模式提高输出
+  extracted_fields:
+    mode: HP
+    effect: higher_output
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e19
+    existing_source_id: DS-071
+    source_name: OCD V2 manual archive
+    canonical_url: https://device.report/m/b2d2c52da8f611d0a584fc801902ab3365720e2c03c471f22909c9fa17db3bb0
+    publisher: Device.report
+    title: OCD V2 manual archive
+    item_url_or_observation_ref: https://device.report/m/b2d2c52da8f611d0a584fc801902ab3365720e2c03c471f22909c9fa17db3bb0
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: HP 模式提高输出
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c20
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Fulltone OCD V2
+  claim_type: voicing
+  claim: HP 模式涉及约 1–2 kHz 中频塑形
+  extracted_fields:
+    mode: HP
+    frequency_hz_approx:
+    - 1000
+    - 2000
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e20
+    existing_source_id: DS-071
+    source_name: OCD V2 manual archive
+    canonical_url: https://device.report/m/b2d2c52da8f611d0a584fc801902ab3365720e2c03c471f22909c9fa17db3bb0
+    publisher: Device.report
+    title: OCD V2 manual archive
+    item_url_or_observation_ref: https://device.report/m/b2d2c52da8f611d0a584fc801902ab3365720e2c03c471f22909c9fa17db3bb0
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: HP 模式涉及约 1–2 kHz 中频塑形
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c21
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: MXR Dyna Comp
+  claim_type: gain_structure
+  claim: 采用 OTA 增益控制结构
+  extracted_fields:
+    topology: OTA
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e21
+    existing_source_id: DS-074
+    source_name: Dyna Comp analysis
+    canonical_url: https://electrosmash.mas-effects.com/mxr-dyna-comp-analysis
+    publisher: ElectroSmash archive
+    title: Dyna Comp analysis
+    item_url_or_observation_ref: https://electrosmash.mas-effects.com/mxr-dyna-comp-analysis
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: B
+    summary: 采用 OTA 增益控制结构
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c22
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: MXR Dyna Comp
+  claim_type: control_semantics
+  claim: Sensitivity 控制压缩表现
+  extracted_fields:
+    control: Sensitivity
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e22
+    existing_source_id: DS-075
+    source_name: Dyna Comp Compressor
+    canonical_url: https://www.jimdunlop.com/mxr-dyna-comp-compressor/
+    publisher: Dunlop
+    title: Dyna Comp Compressor
+    item_url_or_observation_ref: https://www.jimdunlop.com/mxr-dyna-comp-compressor/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: Sensitivity 控制压缩表现
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c23
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: BOSS CS-3
+  claim_type: control
+  claim: 提供 Attack 控制
+  extracted_fields:
+    control: Attack
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e23
+    existing_source_id: DS-076
+    source_name: CS-3
+    canonical_url: https://www.boss.info/us/products/cs-3/
+    publisher: BOSS
+    title: CS-3
+    item_url_or_observation_ref: https://www.boss.info/us/products/cs-3/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 提供 Attack 控制
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c24
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: BOSS CS-3
+  claim_type: control
+  claim: 提供 Sustain 控制
+  extracted_fields:
+    control: Sustain
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e24
+    existing_source_id: DS-076
+    source_name: CS-3
+    canonical_url: https://www.boss.info/us/products/cs-3/
+    publisher: BOSS
+    title: CS-3
+    item_url_or_observation_ref: https://www.boss.info/us/products/cs-3/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 提供 Sustain 控制
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c25
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Keeley Compressor Plus
+  claim_type: control_semantics
+  claim: 具有拾音器相关 Release 模式
+  extracted_fields:
+    control: pickup_mode
+    effect: release
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e25
+    existing_source_id: DS-077
+    source_name: Compressor Plus
+    canonical_url: https://robertkeeley.com/product/keeley-compressor-plus/
+    publisher: Keeley
+    title: Compressor Plus
+    item_url_or_observation_ref: https://robertkeeley.com/product/keeley-compressor-plus/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 具有拾音器相关 Release 模式
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c26
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Keeley Compressor Plus
+  claim_type: control_semantics
+  claim: Blend 用于保留部分原始瞬态
+  extracted_fields:
+    control: Blend
+    effect: dry_signal_contribution
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e26
+    existing_source_id: DS-077
+    source_name: Compressor Plus
+    canonical_url: https://robertkeeley.com/product/keeley-compressor-plus/
+    publisher: Keeley
+    title: Compressor Plus
+    item_url_or_observation_ref: https://robertkeeley.com/product/keeley-compressor-plus/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: Blend 用于保留部分原始瞬态
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c27
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Compressor
+  claim_type: control_semantics
+  claim: Attack 影响压缩建立速度
+  extracted_fields:
+    control: Attack
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e27
+    existing_source_id: DS-073
+    source_name: Live Audio Effect Reference
+    canonical_url: https://www.ableton.com/en/manual/live-audio-effect-reference/
+    publisher: Ableton
+    title: Live Audio Effect Reference
+    item_url_or_observation_ref: https://www.ableton.com/en/manual/live-audio-effect-reference/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: Attack 影响压缩建立速度
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c28
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Compressor
+  claim_type: control_semantics
+  claim: Release 影响压缩恢复速度
+  extracted_fields:
+    control: Release
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e28
+    existing_source_id: DS-073
+    source_name: Live Audio Effect Reference
+    canonical_url: https://www.ableton.com/en/manual/live-audio-effect-reference/
+    publisher: Ableton
+    title: Live Audio Effect Reference
+    item_url_or_observation_ref: https://www.ableton.com/en/manual/live-audio-effect-reference/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: Release 影响压缩恢复速度
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c29
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Compressor
+  claim_type: control_semantics
+  claim: Ratio 决定超过阈值后的稳态压缩比例（理想硬拐点）
+  extracted_fields:
+    control: Ratio
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e29
+    existing_source_id: DS-073
+    source_name: Live Audio Effect Reference
+    canonical_url: https://www.ableton.com/en/manual/live-audio-effect-reference/
+    publisher: Ableton
+    title: Live Audio Effect Reference
+    item_url_or_observation_ref: https://www.ableton.com/en/manual/live-audio-effect-reference/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: Ratio 决定超过阈值后的稳态压缩比例（理想硬拐点）
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c30
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Compressor
+  claim_type: control_semantics
+  claim: Threshold 决定压缩介入的电平条件
+  extracted_fields:
+    control: Threshold
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      scope: 原型实体或通用压缩；不得推定数字模块参数
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e30
+    existing_source_id: DS-073
+    source_name: Live Audio Effect Reference
+    canonical_url: https://www.ableton.com/en/manual/live-audio-effect-reference/
+    publisher: Ableton
+    title: Live Audio Effect Reference
+    item_url_or_observation_ref: https://www.ableton.com/en/manual/live-audio-effect-reference/
+    locator: 对应产品控制说明/技术分析段落（精确定位待核）
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: Threshold 决定压缩介入的电平条件
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。

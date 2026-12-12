@@ -1,0 +1,1062 @@
+task_id: R-06
+batch_id: R-06-B01
+researcher: ChatGPT / 研究归档
+submitted_on: '2026-12-12'
+baseline:
+  master_brief: v0.2
+  protocol: v0.1
+  registry_revision: v0.4
+candidates:
+- local_id: c01
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: recording_identity
+  claim: Warner 再版目录列 1978 年录音，第一曲为 Room 335。
+  extracted_fields:
+    song: Room 335
+    artist: Larry Carlton
+    album: Larry Carlton
+    recordingYear: 1978
+    trackNumber: 1
+    recordingType: studio_candidate
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: null
+    conditions: null
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e01
+    existing_source_id: DS-026
+    source_name: Warner Music Japan 曲目与录音资料
+    canonical_url: https://wmg.jp/discography/12104
+    publisher: Warner Music Japan
+    title: Warner Music Japan 曲目与录音资料
+    item_url_or_observation_ref: https://wmg.jp/discography/12104
+    locator: 录音年份及 track 01
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 本次搜索摘要核对；非全文或实机核验
+    grade_proposed: A
+    summary: Warner 再版目录列 1978 年录音，第一曲为 Room 335。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c02
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: historical_gear
+  claim: Carlton 2024 年采访回忆经典录音时期仍使用早期 MESA/Boogie；精确录音实机型号未知。
+  extracted_fields:
+    ampFamily: early MESA/Boogie
+    exactModel: null
+    confidence: high_for_period_recollection
+    sessionSpecificConfirmation: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: null
+    conditions:
+      scope: 时期回忆，不能证明最终录音唯一器材或排除其他器材
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e02
+    existing_source_id: DS-087
+    source_name: 'Mr. 335: Larry Carlton'
+    canonical_url: https://www.wfit.org/text/music/2024-12-23/mr-335-larry-carlton
+    publisher: WFIT
+    title: 'Mr. 335: Larry Carlton'
+    item_url_or_observation_ref: https://www.wfit.org/text/music/2024-12-23/mr-335-larry-carlton
+    locator: 关于 Room 335 和 Lightning Strikes Twice 的音色问答
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 本次搜索摘要核对；非全文或实机核验
+    grade_proposed: A
+    summary: Carlton 2024 年采访回忆经典录音时期仍使用早期 MESA/Boogie；精确录音实机型号未知。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c03
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: historical_gear
+  claim: 历史报道将这首歌的音色与 ES-335 联系。
+  extracted_fields:
+    guitarCandidate: Gibson ES-335
+    exactYear: null
+    pickupSelection: null
+    confidence: medium
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: null
+    conditions: null
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e03
+    existing_source_id: DS-088
+    source_name: 'Fretprints: Larry Carlton'
+    canonical_url: https://www.vintageguitar.com/87528/fretprints-larry-carlton/
+    publisher: Vintage Guitar
+    title: 'Fretprints: Larry Carlton'
+    item_url_or_observation_ref: https://www.vintageguitar.com/87528/fretprints-larry-carlton/
+    locator: 1978 专辑 / Room 335 段落
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 本次搜索摘要核对；非全文或实机核验
+    grade_proposed: B
+    summary: 历史报道将这首歌的音色与 ES-335 联系。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c04
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: tone_description
+  claim: 专业报道描述该曲具有温暖的 ES-335 音色。
+  extracted_fields:
+    tagId: warm
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: null
+    conditions: null
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e04
+    existing_source_id: DS-088
+    source_name: 'Fretprints: Larry Carlton'
+    canonical_url: https://www.vintageguitar.com/87528/fretprints-larry-carlton/
+    publisher: Vintage Guitar
+    title: 'Fretprints: Larry Carlton'
+    item_url_or_observation_ref: https://www.vintageguitar.com/87528/fretprints-larry-carlton/
+    locator: Room 335 段落
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 本次搜索摘要核对；非全文或实机核验
+    grade_proposed: B
+    summary: 专业报道描述该曲具有温暖的 ES-335 音色。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c05
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: tone_description
+  claim: 专业报道描述该曲具有延音。
+  extracted_fields:
+    tagId: sustaining
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: null
+    conditions: null
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e05
+    existing_source_id: DS-088
+    source_name: 'Fretprints: Larry Carlton'
+    canonical_url: https://www.vintageguitar.com/87528/fretprints-larry-carlton/
+    publisher: Vintage Guitar
+    title: 'Fretprints: Larry Carlton'
+    item_url_or_observation_ref: https://www.vintageguitar.com/87528/fretprints-larry-carlton/
+    locator: Room 335 段落
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 本次搜索摘要核对；非全文或实机核验
+    grade_proposed: B
+    summary: 专业报道描述该曲具有延音。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c06
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: recording_method
+  claim: Carlton 回忆当时尝试一支 87 型麦克风置于约三英尺处。
+  extracted_fields:
+    micLabel: '87'
+    distance_ft_approx: 3
+    finalRecordingUsage: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: null
+    conditions: null
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e06
+    existing_source_id: DS-087
+    source_name: 'Mr. 335: Larry Carlton'
+    canonical_url: https://www.wfit.org/text/music/2024-12-23/mr-335-larry-carlton
+    publisher: WFIT
+    title: 'Mr. 335: Larry Carlton'
+    item_url_or_observation_ref: https://www.wfit.org/text/music/2024-12-23/mr-335-larry-carlton
+    locator: 录音拾音尝试
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 本次搜索摘要核对；非全文或实机核验
+    grade_proposed: A
+    summary: Carlton 回忆当时尝试一支 87 型麦克风置于约三英尺处。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c07
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: recording_method
+  claim: Carlton 回忆当时尝试一支 57 型麦克风置于锥盆附近。
+  extracted_fields:
+    micLabel: '57'
+    position: on_cone
+    finalRecordingUsage: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: null
+    conditions: null
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e07
+    existing_source_id: DS-087
+    source_name: 'Mr. 335: Larry Carlton'
+    canonical_url: https://www.wfit.org/text/music/2024-12-23/mr-335-larry-carlton
+    publisher: WFIT
+    title: 'Mr. 335: Larry Carlton'
+    item_url_or_observation_ref: https://www.wfit.org/text/music/2024-12-23/mr-335-larry-carlton
+    locator: 录音拾音尝试
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 本次搜索摘要核对；非全文或实机核验
+    grade_proposed: A
+    summary: Carlton 回忆当时尝试一支 57 型麦克风置于锥盆附近。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c08
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: reference_audio
+  claim: 历史会话列出 Long Version 音频入口，发行身份与实际音频待核。
+  extracted_fields:
+    referenceAudioUrl: https://www.youtube.com/watch?v=PeXIWyhB4F8
+    durationSecondsApprox: 340
+    listeningVerified: false
+    sectionTimeRange: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: null
+    conditions: null
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e08
+    existing_source_id: DS-090
+    source_name: Room 335 Long Version reference
+    canonical_url: https://www.youtube.com/watch?v=PeXIWyhB4F8
+    publisher: Rhino/Warner（历史线索，身份待核）
+    title: Room 335 Long Version reference
+    item_url_or_observation_ref: https://www.youtube.com/watch?v=PeXIWyhB4F8
+    locator: 历史参考链接
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: D
+    summary: 历史会话列出 Long Version 音频入口，发行身份与实际音频待核。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c09
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: target_hypothesis
+  claim: 主旋律适配目标：适度过载、圆润中频、保留起音及延音，空间效果少量试验。
+  extracted_fields:
+    tags:
+    - warm
+    - sustaining
+    - smooth_lead
+    - midrange_focus
+    - expressive_dynamics
+    - note_definition
+    gainCharacter: light_to_medium_overdrive
+    compression: light_candidate
+    spatialEffect: subtle_room_candidate
+    confidence: provisional
+    listeningVerified: false
+    sectionTimeRange: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: main_theme
+    conditions: null
+  claim_status: inferred
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e09
+    existing_source_id: DS-088
+    source_name: 'Fretprints: Larry Carlton'
+    canonical_url: https://www.vintageguitar.com/87528/fretprints-larry-carlton/
+    publisher: Vintage Guitar
+    title: 'Fretprints: Larry Carlton'
+    item_url_or_observation_ref: https://www.vintageguitar.com/87528/fretprints-larry-carlton/
+    locator: 报道仅支持温暖及延音；其余为项目推断
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: D
+    summary: 主旋律适配目标：适度过载、圆润中频、保留起音及延音，空间效果少量试验。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c10
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: target_hypothesis
+  claim: Solo 可探索较强饱和和延音，但与主旋律的相对差异未实听。
+  extracted_fields:
+    gainCharacter: medium_overdrive_candidate
+    confidence: provisional
+    listeningVerified: false
+    sectionTimeRange: null
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: solo
+    conditions: null
+  claim_status: inferred
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e10
+    existing_source_id: DS-088
+    source_name: 'Fretprints: Larry Carlton'
+    canonical_url: https://www.vintageguitar.com/87528/fretprints-larry-carlton/
+    publisher: Vintage Guitar
+    title: 'Fretprints: Larry Carlton'
+    item_url_or_observation_ref: https://www.vintageguitar.com/87528/fretprints-larry-carlton/
+    locator: 报道与项目适配假设，不支持具体分段对比
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: D
+    summary: Solo 可探索较强饱和和延音，但与主旋律的相对差异未实听。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c11
+  categories:
+  - B
+  dataset: canonical_gear
+  existing_entity_id: null
+  entity: Ibanez AZ2402
+  claim_type: pickup_spec
+  claim: 原厂列出 Hyperion 双线圈拾音器与 dyna-MIX10。
+  extracted_fields:
+    pickups: Seymour Duncan Hyperion HH
+    switching: dyna-MIX10
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions: null
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e11
+    existing_source_id: DS-089
+    source_name: AZ2402 product specification
+    canonical_url: https://www.ibanez.com/usa/products/detail/az2402_00_02.html
+    publisher: Ibanez
+    title: AZ2402 product specification
+    item_url_or_observation_ref: https://www.ibanez.com/usa/products/detail/az2402_00_02.html
+    locator: Specifications / dyna-MIX10
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 本次搜索摘要核对；非全文或实机核验
+    grade_proposed: A
+    summary: 原厂列出 Hyperion 双线圈拾音器与 dyna-MIX10。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c12
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: rig_adaptation
+  claim: AZ2402 起始试听建议：主旋律先试琴颈全双线圈，关闭 Power Tap，按实际输入调整。
+  extracted_fields:
+    guitar: Ibanez AZ2402
+    suggestedPickupSelection: neck_humbucker
+    powerTap: false
+    volumeSuggested:
+    - 8
+    - 10
+    toneSuggested:
+    - 7
+    - 9
+    outputTarget: FRFR
+    listeningVerified: false
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: main_theme
+    conditions: null
+  claim_status: inferred
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e12
+    existing_source_id: DS-089
+    source_name: AZ2402 product specification
+    canonical_url: https://www.ibanez.com/usa/products/detail/az2402_00_02.html
+    publisher: Ibanez
+    title: AZ2402 product specification
+    item_url_or_observation_ref: https://www.ibanez.com/usa/products/detail/az2402_00_02.html
+    locator: 原厂拾音器组合；旋钮设置为项目建议
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: D
+    summary: AZ2402 起始试听建议：主旋律先试琴颈全双线圈，关闭 Power Tap，按实际输入调整。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c13
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: adaptation_candidate
+  claim: Quad Cortex 的四模块串联研究候选；过载可旁路，非历史原链。
+  extracted_fields:
+    device: Quad Cortex
+    modules:
+    - model: Green 808
+      role: overdrive
+      firmwareIntroducedCandidate: 1.0.0
+      optional: true
+      parameters: null
+    - model: CA 1Star Drive 100W Normal
+      role: amp
+      firmwareIntroducedCandidate: 1.0.0
+      optional: false
+      parameters: null
+    - model: 112 US DLX SC64
+      role: cab
+      firmwareIntroducedCandidate: 1.0.2
+      optional: false
+      parameters: null
+    - model: Room
+      role: reverb
+      firmwareIntroducedCandidate: 1.0.0
+      optional: false
+      parameters: null
+    mappingKind: functional_adaptation_candidate
+    outputTarget: FRFR
+    hardwareCompatibilityValidation: pending
+    parameterValidation: pending
+    audioSimilarityValidation: not_tested
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: main_theme
+    conditions: null
+  claim_status: inferred
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e13
+    existing_source_id: DS-002
+    source_name: Neural DSP Device List
+    canonical_url: https://neuraldsp.com/device-list
+    publisher: Neural DSP
+    title: Neural DSP Device List
+    item_url_or_observation_ref: https://neuraldsp.com/device-list
+    locator: 官方模型目录；适配选择为项目推论，引入版本待逐项确认
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: D
+    summary: Quad Cortex 的四模块串联研究候选；过载可旁路，非历史原链。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c14
+  categories:
+  - D
+  dataset: song_tones
+  existing_entity_id: null
+  entity: Larry Carlton / Room 335 (1978 studio)
+  claim_type: adaptation_candidate
+  claim: Helix Floor 的四模块串联研究候选；过载可旁路，非历史原链。
+  extracted_fields:
+    device: Helix Floor
+    modules:
+    - model: Scream 808
+      role: overdrive
+      firmwareIntroducedCandidate: '1.00'
+      optional: true
+      parameters: null
+    - model: Cali Texas Ch2
+      role: amp
+      firmwareIntroducedCandidate: '2.50'
+      optional: false
+      parameters: null
+    - model: 1x12 Open Cast
+      role: cab
+      firmwareIntroducedCandidate: '3.60'
+      optional: false
+      parameters: null
+    - model: Dynamic Room
+      role: reverb
+      firmwareIntroducedCandidate: '3.15'
+      optional: false
+      parameters: null
+    mappingKind: functional_adaptation_candidate
+    outputTarget: FRFR
+    hardwareCompatibilityValidation: pending
+    parameterValidation: pending
+    audioSimilarityValidation: not_tested
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: larry_carlton_room_335_1978_studio
+    section_or_time_range: main_theme
+    conditions: null
+  claim_status: inferred
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e14
+    existing_source_id: DS-004
+    source_name: Line 6 Models List
+    canonical_url: https://cdn.line6.com/helix-models/
+    publisher: Line 6
+    title: Line 6 Models List
+    item_url_or_observation_ref: https://cdn.line6.com/helix-models/
+    locator: 官方模型目录；适配选择为项目推论，引入版本待逐项确认
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: D
+    summary: Helix Floor 的四模块串联研究候选；过载可旁路，非历史原链。
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c15
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Quad Cortex / Green 808
+  claim_type: catalog_presence
+  claim: 目录模块名称候选：Green 808
+  extracted_fields:
+    displayName: Green 808
+    role: overdrive
+    firmwareIntroducedCandidate: 1.0.0
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      device_family: Quad Cortex
+      exact_sku_and_firmware_pending: true
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e15
+    existing_source_id: DS-002
+    source_name: Neural DSP Device List
+    canonical_url: https://neuraldsp.com/device-list
+    publisher: Neural DSP
+    title: Neural DSP Device List
+    item_url_or_observation_ref: https://neuraldsp.com/device-list
+    locator: 对应官方目录条目；目标实机兼容性未确认
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 目录模块名称候选：Green 808
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c16
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Quad Cortex / CA 1Star Drive 100W Normal
+  claim_type: catalog_presence
+  claim: 目录模块名称候选：CA 1Star Drive 100W Normal
+  extracted_fields:
+    displayName: CA 1Star Drive 100W Normal
+    role: amp
+    firmwareIntroducedCandidate: 1.0.0
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      device_family: Quad Cortex
+      exact_sku_and_firmware_pending: true
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e16
+    existing_source_id: DS-002
+    source_name: Neural DSP Device List
+    canonical_url: https://neuraldsp.com/device-list
+    publisher: Neural DSP
+    title: Neural DSP Device List
+    item_url_or_observation_ref: https://neuraldsp.com/device-list
+    locator: 对应官方目录条目；目标实机兼容性未确认
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 本次搜索摘要核对；非全文或实机核验
+    grade_proposed: A
+    summary: 目录模块名称候选：CA 1Star Drive 100W Normal
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c17
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Quad Cortex / 112 US DLX SC64
+  claim_type: catalog_presence
+  claim: 目录模块名称候选：112 US DLX SC64
+  extracted_fields:
+    displayName: 112 US DLX SC64
+    role: cab
+    firmwareIntroducedCandidate: 1.0.2
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      device_family: Quad Cortex
+      exact_sku_and_firmware_pending: true
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e17
+    existing_source_id: DS-002
+    source_name: Neural DSP Device List
+    canonical_url: https://neuraldsp.com/device-list
+    publisher: Neural DSP
+    title: Neural DSP Device List
+    item_url_or_observation_ref: https://neuraldsp.com/device-list
+    locator: 对应官方目录条目；目标实机兼容性未确认
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 本次搜索摘要核对；非全文或实机核验
+    grade_proposed: A
+    summary: 目录模块名称候选：112 US DLX SC64
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c18
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Quad Cortex / Room
+  claim_type: catalog_presence
+  claim: 目录模块名称候选：Room
+  extracted_fields:
+    displayName: Room
+    role: reverb
+    firmwareIntroducedCandidate: 1.0.0
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      device_family: Quad Cortex
+      exact_sku_and_firmware_pending: true
+  claim_status: documented
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e18
+    existing_source_id: DS-002
+    source_name: Neural DSP Device List
+    canonical_url: https://neuraldsp.com/device-list
+    publisher: Neural DSP
+    title: Neural DSP Device List
+    item_url_or_observation_ref: https://neuraldsp.com/device-list
+    locator: 对应官方目录条目；目标实机兼容性未确认
+    revision_or_commit: null
+    checked_on: '2026-12-12'
+    method: 本次搜索摘要核对；非全文或实机核验
+    grade_proposed: A
+    summary: 目录模块名称候选：Room
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c19
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Helix Floor / Scream 808
+  claim_type: catalog_presence
+  claim: 目录模块名称候选：Scream 808
+  extracted_fields:
+    displayName: Scream 808
+    role: overdrive
+    firmwareIntroducedCandidate: '1.00'
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      device_family: Helix Floor
+      exact_sku_and_firmware_pending: true
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e19
+    existing_source_id: DS-004
+    source_name: Line 6 Models List
+    canonical_url: https://cdn.line6.com/helix-models/
+    publisher: Line 6
+    title: Line 6 Models List
+    item_url_or_observation_ref: https://cdn.line6.com/helix-models/
+    locator: 对应官方目录条目；目标实机兼容性未确认
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 目录模块名称候选：Scream 808
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c20
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Helix Floor / Cali Texas Ch2
+  claim_type: catalog_presence
+  claim: 目录模块名称候选：Cali Texas Ch2
+  extracted_fields:
+    displayName: Cali Texas Ch2
+    role: amp
+    firmwareIntroducedCandidate: '2.50'
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      device_family: Helix Floor
+      exact_sku_and_firmware_pending: true
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e20
+    existing_source_id: DS-004
+    source_name: Line 6 Models List
+    canonical_url: https://cdn.line6.com/helix-models/
+    publisher: Line 6
+    title: Line 6 Models List
+    item_url_or_observation_ref: https://cdn.line6.com/helix-models/
+    locator: 对应官方目录条目；目标实机兼容性未确认
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 目录模块名称候选：Cali Texas Ch2
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c21
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Helix Floor / 1x12 Open Cast
+  claim_type: catalog_presence
+  claim: 目录模块名称候选：1x12 Open Cast
+  extracted_fields:
+    displayName: 1x12 Open Cast
+    role: cab
+    firmwareIntroducedCandidate: '3.60'
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      device_family: Helix Floor
+      exact_sku_and_firmware_pending: true
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e21
+    existing_source_id: DS-004
+    source_name: Line 6 Models List
+    canonical_url: https://cdn.line6.com/helix-models/
+    publisher: Line 6
+    title: Line 6 Models List
+    item_url_or_observation_ref: https://cdn.line6.com/helix-models/
+    locator: 对应官方目录条目；目标实机兼容性未确认
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 目录模块名称候选：1x12 Open Cast
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
+- local_id: c22
+  categories:
+  - A
+  dataset: device_models
+  existing_entity_id: null
+  entity: Helix Floor / Dynamic Room
+  claim_type: catalog_presence
+  claim: 目录模块名称候选：Dynamic Room
+  extracted_fields:
+    displayName: Dynamic Room
+    role: reverb
+    firmwareIntroducedCandidate: '3.15'
+  scope:
+    device_sku: null
+    firmware: null
+    editor_and_mode: null
+    recording_id: null
+    section_or_time_range: null
+    conditions:
+      device_family: Helix Floor
+      exact_sku_and_firmware_pending: true
+  claim_status: unknown
+  verification_status: pending
+  ingest_approval: not_approved
+  evidence:
+  - local_id: e22
+    existing_source_id: DS-004
+    source_name: Line 6 Models List
+    canonical_url: https://cdn.line6.com/helix-models/
+    publisher: Line 6
+    title: Line 6 Models List
+    item_url_or_observation_ref: https://cdn.line6.com/helix-models/
+    locator: 对应官方目录条目；目标实机兼容性未确认
+    revision_or_commit: null
+    checked_on: null
+    method: 本会话历史研究线索；本次归档未独立复核
+    grade_proposed: A
+    summary: 目录模块名称候选：Dynamic Room
+    rights:
+      status: unknown
+      terms_ref: null
+      allowed_use: null
+  duplicates_or_conflicts: []
+  gaps:
+  - 独立复核来源、适用版本及许可；不得直接入库。
+  next_action: 领域负责人核验；Qoder 对齐 Schema 后按审核回执处理。
